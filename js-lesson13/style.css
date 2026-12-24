@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+body {
+    margin: 100px;
+}
+
+.box {
+    width: 500px;
+    height: 500px;
+    background-color: #999999;
+}
